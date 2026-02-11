@@ -1,0 +1,30 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# ===== Virtual environment =====
+venv/
+.env/
+.env*/
+
+# ===== VS Code =====
+.vscode/
+*.code-workspace
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
+
+# ===== Logs =====
+*.log
+
+# ===== Build / cache =====
+build/
+dist/
+*.egg-info/
+.cache/
+
+# ===== Flet =====
+.flet/
